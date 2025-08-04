@@ -10,6 +10,8 @@ Download the Teams app package from the official GitHub repository:
 
 🔗 [Download Epiq Legal Assistant - TeamsAppv2.zip](https://github.com/EpiqGlobal-IG-Team/Epiq-Legal-Assistant-Agent/blob/main/Epiq%20Legal%20Assistant-TeamsAppv2.zip)
 
+Click the (...) and select Download to save the file locally.
+
 Save the `.zip` file to a location you can easily access.
 
 ---
