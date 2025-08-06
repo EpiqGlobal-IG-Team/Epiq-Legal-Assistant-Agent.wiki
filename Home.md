@@ -8,7 +8,7 @@ This guide provides step-by-step instructions to install the **Epiq Legal Assist
 
 Download the Teams app package from the official GitHub repository:
 
-🔗 [Download Epiq Legal Assistant - TeamsAppv2.zip](https://github.com/EpiqGlobal-IG-Team/Epiq-Legal-Assistant-Agent/blob/main/Epiq%20Legal%20Assistant-TeamsAppv2.zip)
+🔗 [Download Epiq Legal Assistant - TeamsApp-v3.zip](https://github.com/EpiqGlobal-IG-Team/Epiq-Legal-Assistant-Agent/blob/4fcc673c9dea1c87574bca19b357bf185cf19ed4/Epiq%20Legal%20Assistant-TeamsApp-v3.zip)
 
 Click the (...) and select Download to save the file locally.
 
