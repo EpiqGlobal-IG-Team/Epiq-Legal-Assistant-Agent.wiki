@@ -29,7 +29,8 @@ Once you have the `.zip` file, follow these steps to upload it into Microsoft Te
    `Epiq Legal Assistant.zip`
 7. Click **Open** and then **Add** to complete the installation.
 
-> ⚠️ **Note:** You may need approval from your **IT administrator** to upload custom apps. Before enabling or deploying this feature, verify that both the app and its knowledge sources comply with your organization’s AI policies. If app installations are restricted, ask your IT team to enable the feature after reviewing it for compliance. The example prompts and outputs provided are for reference only, as their results may change over time. This agent is provided as an example to illustrate how legal professionals can develop M365 Copilot studio agents for day-to-day activities. Including the "About Epiq v2" knowledge source is optional and demonstrates how different knowledge sources and instructions may be utilized to create agents suited to various tasks.
+> ⚠️ **Note:** You may need approval from your **IT administrator** to upload custom apps. Before enabling or deploying this agent, verify that both the app and its knowledge sources comply with your organization’s AI policies. If app installations are restricted, ask your IT team to approve the agent after reviewing it for compliance. The example prompts and outputs provided are for reference only, as their results may change over time. This agent is provided as an example to illustrate how legal professionals can develop M365 Copilot studio agents for day-to-day activities. Using the "About Epiq v2" knowledge source is optional, but it shows how agents can use various sources and instructions for different tasks.
+
 
 
 
